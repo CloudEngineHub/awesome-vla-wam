@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🤖 Awesome VLA & WAM & Agentic & Locomotion
+# 🤖 Awesome RUA & VLA & WAM
 
-**📜 A Curated List of Vision-Language-Action (VLA) and World Action Models (WAM) and Robotic Agentics & Locomotion and Beyond** </br>
+**📜 A Curated List of Robotics Foundation Models, such as Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), and World Action Models (WAMs).** </br>
 
 <p align="center">
   <img src="awesome-vla-wam.jpg" alt="Awesome VLA & WAM" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
@@ -14,7 +14,10 @@
 
 ## Overview
 - 🎯 [Aim](#aim)
-- 📚 [VLA Definition](#vla-definition) | [WAM Definition](#wam-definition) | [Robotic Agentics Definition](#robotic-agentics-definition) | [Policy Definition](#policy-definition) | [Locomotion Definition](#locomotion-definition) | [LAM Definition](#lam-definition) | [HAP Definition](#hap-definition)
+- 📚 [Robotic Agentics Definition](#robotic-agentics-definition) | [VLA Definition](#vla-definition) | [WAM Definition](#wam-definition) | [Policy Definition](#policy-definition) | [Locomotion Definition](#locomotion-definition) | [LAM Definition](#lam-definition) | [HAP Definition](#hap-definition)
+
+**Robotic Agentics**
+- 🌐 [Robotic Agentics](#robotic-agentics)
 
 **Vision-Language-Action (VLA) Models**
 - 🧠 [VLA Models](#vla-models)
@@ -22,9 +25,6 @@
 **World Action Models (WAM)**
 - 🌌 [World Models](#world-models)
 - 🌍 [World Action Models](#world-action-models)
-
-**Robotic Agentics**
-- 🌐 [Robotic Agentics](#robotic-agentics)
 
 **Policies**
 - 🦾 [Policies](#policies)
@@ -93,6 +93,58 @@ Latent Action Models (LAMs) learn action-like latent representations from unlabe
 Human Action Pretraining (HAP) methods pretrain robot policies on human behavior data using explicit action supervision extracted or recorded from human demonstrations, such as hand pose, full-body trajectories or UMI pose. The pretrained policy is subsequently aligned or finetuned on robot data to produce executable robot actions. A representative example is EgoScale.
 
 - [⭐️] **Egoscale**, EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data. [![arXiv](https://img.shields.io/badge/arXiv-2602.16710-b31b1b.svg)](https://arxiv.org/abs/2602.16710) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/egoscale/)
+
+## Robotic Agentics
+
+- **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
+
+- [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
+
+- [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/)
+
+- **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
+
+- [🌟] **Has GPT-6-Astra Achieved Embodied Intelligence?** [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
+
+- **COAP**, Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement. [![arXiv](https://img.shields.io/badge/arXiv-2610.12369-b31b1b.svg)](https://arxiv.org/abs/2610.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://etmcode-bit.github.io/)
+
+- **Astranomy**, Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/srl/projects/astranomy/)
+
+- **PhysEvo**, PhysEvo: Astra Can Act, Let It. [![arXiv](https://img.shields.io/badge/arXiv-2610.08995-b31b1b.svg)](https://arxiv.org/abs/2610.08995) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://anonymous-report-777.github.io/)
+
+- **OpenRUA**, OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies. [![arXiv](https://img.shields.io/badge/arXiv-2610.02459-b31b1b.svg)](https://arxiv.org/abs/2610.02459) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/terminalworld/OpenRUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openrua.sh/)
+
+- **RPG**, Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2610.02204-b31b1b.svg)](https://arxiv.org/abs/2610.02204) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpg-robot.github.io/)
+
+- **PyRUA-Lean**, Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens. [![arXiv](https://img.shields.io/badge/arXiv-2610.01939-b31b1b.svg)](https://arxiv.org/abs/2610.01939) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/)
+
+- **GPT-as-Policy**, Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies. [![arXiv](https://img.shields.io/badge/arXiv-2609.38537-b31b1b.svg)](https://arxiv.org/abs/2609.38537) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galaxygeneralrobotics.github.io/astra-policy/)
+
+- **Spotter**, Spotter: Let the Embodied Model Lead, and the VLM Reflect for It. [![arXiv](https://img.shields.io/badge/arXiv-2609.36808-b31b1b.svg)](https://arxiv.org/abs/2609.36808) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zqc3117.github.io/Spotter/)
+
+- **GPT-6 Astra**, An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond. [![arXiv](https://img.shields.io/badge/arXiv-2609.24170-b31b1b.svg)](https://arxiv.org/abs/2609.24170) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodojo-benchmark.com/report/gpt-6-astra-eval)
+
+- **Show-Harness**, Show-Harness: Just a VLM Agent Can Play Robots. [![arXiv](https://img.shields.io/badge/arXiv-2609.10522-b31b1b.svg)](https://arxiv.org/abs/2609.10522) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/Show-Harness/)
+
+- **OpenETA**, ETA: A New Agentic Paradigm for Embodied Tasks. [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/)
+
+- [⭐️] **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/models/gemini-robotics/)
+
+- **Harness VLA**, Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. [![arXiv](https://img.shields.io/badge/arXiv-2607.08448-b31b1b.svg)](https://arxiv.org/abs/2607.08448) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harnessvla.github.io)
+
+- **CaP-X**, CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2603.22435-b31b1b.svg)](https://arxiv.org/abs/2603.22435) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://capgym.github.io)
+
+- **Dream2Flow**, Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow. [![arXiv](https://img.shields.io/badge/arXiv-2512.24766-b31b1b.svg)](https://arxiv.org/abs/2512.24766) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dream2flow.github.io)
+
+- **ReKep**, ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2409.01652-b31b1b.svg)](https://arxiv.org/abs/2409.01652) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rekep-robot.github.io)
+
+- **VoxPoser**, VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io)
+
+- **MOO**, Open-World Object Manipulation using Pre-Trained Vision-Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2303.00905-b31b1b.svg)](https://arxiv.org/abs/2303.00905) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robot-moo.github.io/)
+
+- [⭐️] **Code as Policies**, Code as Policies: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
+
+- [⭐️] **Zero-Shot Planner**, Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2201.07207-b31b1b.svg)](https://arxiv.org/abs/2201.07207) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenlonghuang.com/language-planner/)
 
 
 ## VLA Models
@@ -482,57 +534,6 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Dyna**, Integrated Architectures for Learning, Planning, and Reacting Based on Approximating Dynamic Programming. [![Paper](https://img.shields.io/badge/Paper-Link-blue)](https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9781558601413500304)
 
-## Robotic Agentics
-
-- **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
-
-- [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
-
-- [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/)
-
-- **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
-
-- [🌟] **Has GPT-6-Astra Achieved Embodied Intelligence?** [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
-
-- **COAP**, Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement. [![arXiv](https://img.shields.io/badge/arXiv-2610.12369-b31b1b.svg)](https://arxiv.org/abs/2610.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://etmcode-bit.github.io/)
-
-- **Astranomy**, Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/srl/projects/astranomy/)
-
-- **PhysEvo**, PhysEvo: Astra Can Act, Let It. [![arXiv](https://img.shields.io/badge/arXiv-2610.08995-b31b1b.svg)](https://arxiv.org/abs/2610.08995) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://anonymous-report-777.github.io/)
-
-- **OpenRUA**, OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies. [![arXiv](https://img.shields.io/badge/arXiv-2610.02459-b31b1b.svg)](https://arxiv.org/abs/2610.02459) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/terminalworld/OpenRUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openrua.sh/)
-
-- **RPG**, Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2610.02204-b31b1b.svg)](https://arxiv.org/abs/2610.02204) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpg-robot.github.io/)
-
-- **PyRUA-Lean**, Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens. [![arXiv](https://img.shields.io/badge/arXiv-2610.01939-b31b1b.svg)](https://arxiv.org/abs/2610.01939) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/)
-
-- **GPT-as-Policy**, Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies. [![arXiv](https://img.shields.io/badge/arXiv-2609.38537-b31b1b.svg)](https://arxiv.org/abs/2609.38537) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galaxygeneralrobotics.github.io/astra-policy/)
-
-- **Spotter**, Spotter: Let the Embodied Model Lead, and the VLM Reflect for It. [![arXiv](https://img.shields.io/badge/arXiv-2609.36808-b31b1b.svg)](https://arxiv.org/abs/2609.36808) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zqc3117.github.io/Spotter/)
-
-- **GPT-6 Astra**, An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond. [![arXiv](https://img.shields.io/badge/arXiv-2609.24170-b31b1b.svg)](https://arxiv.org/abs/2609.24170) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodojo-benchmark.com/report/gpt-6-astra-eval)
-
-- **Show-Harness**, Show-Harness: Just a VLM Agent Can Play Robots. [![arXiv](https://img.shields.io/badge/arXiv-2609.10522-b31b1b.svg)](https://arxiv.org/abs/2609.10522) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/Show-Harness/)
-
-- **OpenETA**, ETA: A New Agentic Paradigm for Embodied Tasks. [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/)
-
-- [⭐️] **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/models/gemini-robotics/)
-
-- **Harness VLA**, Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. [![arXiv](https://img.shields.io/badge/arXiv-2607.08448-b31b1b.svg)](https://arxiv.org/abs/2607.08448) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harnessvla.github.io)
-
-- **CaP-X**, CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2603.22435-b31b1b.svg)](https://arxiv.org/abs/2603.22435) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://capgym.github.io)
-
-- **Dream2Flow**, Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow. [![arXiv](https://img.shields.io/badge/arXiv-2512.24766-b31b1b.svg)](https://arxiv.org/abs/2512.24766) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dream2flow.github.io)
-
-- **ReKep**, ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2409.01652-b31b1b.svg)](https://arxiv.org/abs/2409.01652) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rekep-robot.github.io)
-
-- **VoxPoser**, VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io)
-
-- **MOO**, Open-World Object Manipulation using Pre-Trained Vision-Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2303.00905-b31b1b.svg)](https://arxiv.org/abs/2303.00905) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robot-moo.github.io/)
-
-- [⭐️] **Code as Policies**, Code as Policies: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
-
-- [⭐️] **Zero-Shot Planner**, Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2201.07207-b31b1b.svg)](https://arxiv.org/abs/2201.07207) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenlonghuang.com/language-planner/)
 
 ## Policies
 
