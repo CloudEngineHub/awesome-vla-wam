@@ -2,22 +2,22 @@
 
 # 🤖 Awesome RUA & VLA & WAM
 
-**📜 A Curated List of Robotics Foundation Models, such as Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), and World Action Models (WAMs).** </br>
+**📜 A curated list of research on Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), World Action Models (WAMs), and related approaches.**
 
 <p align="center">
-  <img src="awesome-vla-wam.jpg" alt="Awesome VLA & WAM" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
+  <img src="awesome-rua-vla-wam.jpg" alt="Awesome RUA &amp; VLA &amp; WAM" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
 </p>
 
-*Photo Credit: [Gemini-Nano-Banana🍌](https://aistudio.google.com/models/gemini-3-pro-image)*.
+*Cover adapted with OpenAI ImageGen from the original illustration generated with Gemini-Nano-Banana.*
 
 </div>
 
 ## Overview
 - 🎯 [Aim](#aim)
-- 📚 [Robotic Agentics Definition](#robotic-agentics-definition) | [VLA Definition](#vla-definition) | [WAM Definition](#wam-definition) | [Policy Definition](#policy-definition) | [Locomotion Definition](#locomotion-definition) | [LAM Definition](#lam-definition) | [HAP Definition](#hap-definition)
+- 📚 [RUA Definition](#rua-definition) | [VLA Definition](#vla-definition) | [WAM Definition](#wam-definition) | [Policy Definition](#policy-definition) | [Locomotion Definition](#locomotion-definition) | [LAM Definition](#lam-definition) | [HAP Definition](#hap-definition)
 
-**Robotic Agentics**
-- 🌐 [Robotic Agentics](#robotic-agentics)
+**Robot-Use Agents (RUAs)**
+- 🌐 [Robot-Use Agents](#robot-use-agents)
 
 **Vision-Language-Action (VLA) Models**
 - 🧠 [VLA Models](#vla-models)
@@ -49,10 +49,19 @@
 
 
 ## Aim
-This repository provides a curated and systematically organized collection of research on Vision-Language-Action models (VLAs), World Action Models (WAMs), Robotic Agentics, and related approaches. It aims to offer a comprehensive view of recent advances toward robotics foundation models and to clarify the connections among different research directions.
+This repository curates research on Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), and World Action Models (WAMs) as three paradigms for general-purpose robot control. It also covers related work on robot policies, locomotion, latent action models, and human action pretraining.
 
-The repository will be continuously updated and refined as the field evolves. Contributions are highly welcome! If you know of relevant papers that should be included, please submit a pull request or open an issue. Join us in maintaining a high-quality VLA, WAM & More research list and advancing the development of robotics foundation models.
+The repository will be continuously updated and refined as the field evolves. Contributions are highly welcome! If you know of relevant papers that should be included, please submit a pull request or open an issue.
 
+<a name="robotic-agentics-definition"></a>
+
+## RUA Definition
+
+Robot-Use Agents (RUAs) use general-purpose foundation models to operate robots through software interfaces. An agent harness gives the model access to observations and control tools. The agent can invoke robot skills, issue control commands, or generate and execute code, then use feedback to choose its next action. This term was recently introduced by Phillip Isola, while the underlying concept has been extensively explored in prior Code as Policies work.
+
+- **Phillip Isola**, [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html).
+
+- [⭐️] **Code as Policies**, Code as Policies: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
 
 ## VLA Definition
 Vision-Language-Action models (VLAs) are robot policies built upon pretrained Vision-Language Models (VLMs). By inheriting their rich visual understanding, language grounding, and semantic knowledge, VLAs provide a scalable path toward general-purpose, language-conditioned robot policies. The term Vision-Language-Action model was introduced and formally established by RT-2.
@@ -66,15 +75,9 @@ World Action Models (WAMs) are robot policies that explicitly leverage world mod
 
 VLAs and WAMs are not mutually exclusive. A WAM built upon a pretrained VLM can simultaneously be considered both a VLA and a WAM.
 
-## Robotic Agentics Definition
-
-Robotic Agentics refers to a class of robot policies that use an Agentic Harness to control robots. Depending on the tools used, these methods can be grouped into two categories: those that compose a suite of perception and control algorithms as tools, such as Code as Policies and CaP-X, and those that directly use large models, such as Show-Harness and GPT6-Astra.
-
-- [⭐️] **Code as Policies**, Code as Policies: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
-
 ## Policy Definition
 
-In its broadest sense, a robot policy refers to any model that predicts actions, including VLAs and WAMs. In this repository, however, the Policy category specifically refers to robot policies trained primarily from scratch on robot data for action prediction, without relying on pretrained VLMs or explicit visual (2D/Video/3D) generation pretraining. A representative example is Diffusion Policy.
+In its broadest sense, a robot policy determines how a robot selects actions. RUAs, VLAs, and WAMs can all serve as robot policies. The Policies section focuses on robot policies trained primarily from scratch on robot data for action prediction, without relying on pretrained VLMs or explicit visual (2D/Video/3D) generation pretraining. A representative example is Diffusion Policy.
 
 - [⭐️] **Diffusion Policy**, Diffusion Policy: Visuomotor Policy Learning via Action Diffusion. [![arXiv](https://img.shields.io/badge/arXiv-2303.04137-b31b1b.svg)](https://arxiv.org/abs/2303.04137) [![Website](https://img.shields.io/badge/Website-Link-blue)](http://diffusion-policy.cs.columbia.edu)
 
@@ -94,7 +97,9 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Egoscale**, EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data. [![arXiv](https://img.shields.io/badge/arXiv-2602.16710-b31b1b.svg)](https://arxiv.org/abs/2602.16710) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/egoscale/)
 
-## Robotic Agentics
+<a name="robotic-agentics"></a>
+
+## Robot-Use Agents
 
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
 
