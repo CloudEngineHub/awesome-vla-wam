@@ -361,6 +361,10 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## World Models
 
+- [⭐️] **MUNDO**, MUNDO: Towards Customizable World Models. [![arXiv](https://img.shields.io/badge/arXiv-2611.37932-b31b1b.svg)](https://arxiv.org/abs/2611.37932) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/Luo-Yihang/Mundo) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/)
+
+- **Real2Worlds2Real**, Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.31098-b31b1b.svg)](https://arxiv.org/abs/2611.31098) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/real2worlds2real/real2worlds2real) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://real2worlds2real.github.io/)
+
 - **Ropedia W0**, Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience. [![arXiv](https://img.shields.io/badge/arXiv-2610.26855-b31b1b.svg)](https://arxiv.org/abs/2610.26855) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/Ropedia/ropedia-w0) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ropedia.github.io/ropedia-w0/)
 
 - [⭐️] **Puffin-World**, Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States. [![arXiv](https://img.shields.io/badge/arXiv-2609.04196-b31b1b.svg)](https://arxiv.org/abs/2609.04196) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kangliao929.github.io/projects/puffin-world/)
