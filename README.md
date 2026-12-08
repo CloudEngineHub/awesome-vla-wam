@@ -127,6 +127,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
 
+- **FastHarness**, FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies. [![arXiv](https://img.shields.io/badge/arXiv-2610.31427-b31b1b.svg)](https://arxiv.org/abs/2610.31427) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/FastHarness/fast-harness) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fastharness.github.io/)
+
 - **GPT-GEAR**, Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning. [![arXiv](https://img.shields.io/badge/arXiv-2610.28259-b31b1b.svg)](https://arxiv.org/abs/2610.28259) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/6UOOON9/GPT-GEAR) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://6uooon9.github.io/GPT-GEAR/)
 
 - [🌟] **Has GPT-6-Astra Achieved Embodied Intelligence?** [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
