@@ -103,7 +103,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **FlashRobo**, FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/xiyuanyang45/FlashRobo) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/)
 
-- [⭐️] **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/roboterax/Fast-RUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/)
+- **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/roboterax/Fast-RUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/)
 
 - **RoMA**, RoMA: VLM as Universal Robot Policy via Environment Scaling. [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/vlm-as-policy/RoMA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
 
@@ -113,6 +113,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
 
+- **ACAP**, ACAP: Asynchronous Coding Agents for Efficient Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.31205-b31b1b.svg)](https://arxiv.org/abs/2611.31205) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://projects.zxhezexin.com/acap/)
+
 - [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
 
 - [⭐️] **PEAR**, Training Reasoning Models in Simulation to Natively Use Real Robots. [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/mit-han-lab/pear) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/)
@@ -120,6 +122,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/)
 
 - **AMP1**, On Agentic Manipulation Policies. [![arXiv](https://img.shields.io/badge/arXiv-2611.09892-b31b1b.svg)](https://arxiv.org/abs/2611.09892) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/apple-aiml-research/ml-amp) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-amp/)
+
+- **CaPtain**, CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic. [![arXiv](https://img.shields.io/badge/arXiv-2610.40799v2-b31b1b.svg)](https://arxiv.org/abs/2610.40799v2) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/waltstephen/CaPtain) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://waltstephen.github.io/captain/)
 
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
 
@@ -357,6 +361,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## World Models
 
+- **Ropedia W0**, Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience. [![arXiv](https://img.shields.io/badge/arXiv-2610.26855-b31b1b.svg)](https://arxiv.org/abs/2610.26855) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/Ropedia/ropedia-w0) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ropedia.github.io/ropedia-w0/)
+
 - [⭐️] **Puffin-World**, Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States. [![arXiv](https://img.shields.io/badge/arXiv-2609.04196-b31b1b.svg)](https://arxiv.org/abs/2609.04196) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kangliao929.github.io/projects/puffin-world/)
 
 - **Qwen-RobotWorld**, Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation. [![arXiv](https://img.shields.io/badge/arXiv-2606.17030-b31b1b.svg)](https://arxiv.org/abs/2606.17030) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://qwen.ai/blog?id=qwen-robotworld)
@@ -402,6 +408,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - **MAWAM**, MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.25105-b31b1b.svg)](https://arxiv.org/abs/2611.25105) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/lpr/mawam/)
 
 - **CloudRobo-WM**, CloudRobo-WM: A Simple Multi-Modal World Model for Robotic Manipulation. [![Paper](https://img.shields.io/badge/Paper-Link-blue)](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.huaweicloud.com/product/cloudrobo.html)
+
+- [⭐️] **GR00T 2**, GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation. [![Paper](https://img.shields.io/badge/Paper-Link-blue)](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/gr00t-2/)
 
 - [⭐️] **Dream-1**, Zero-Shot to New Robots: Introducing Dream-1. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dreamlabs.ai/research/dream-1/)
 
