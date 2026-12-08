@@ -105,6 +105,10 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/roboterax/Fast-RUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/)
 
+- **RoMA**, RoMA: VLM as Universal Robot Policy via Environment Scaling. [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/vlm-as-policy/RoMA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
+
+- **X-Harness**, Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/google-research/x-as-policies) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/)
+
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
 
 - [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
@@ -112,6 +116,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - [⭐️] **PEAR**, Training Reasoning Models in Simulation to Natively Use Real Robots. [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/mit-han-lab/pear) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/)
 
 - [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/)
+
+- **AMP1**, On Agentic Manipulation Policies. [![arXiv](https://img.shields.io/badge/arXiv-2611.09892-b31b1b.svg)](https://arxiv.org/abs/2611.09892) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/apple-aiml-research/ml-amp) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-amp/)
 
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
 
@@ -378,6 +384,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - **MAWAM**, MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.25105-b31b1b.svg)](https://arxiv.org/abs/2611.25105) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/lpr/mawam/)
 
 - **CloudRobo-WM**, CloudRobo-WM: A Simple Multi-Modal World Model for Robotic Manipulation. [![Paper](https://img.shields.io/badge/Paper-Link-blue)](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.huaweicloud.com/product/cloudrobo.html)
+
+- [⭐️] **Dream-1**, Zero-Shot to New Robots: Introducing Dream-1. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dreamlabs.ai/research/dream-1/)
 
 - **VPP2**, Video Prediction Policy 2: Predict Better, Act Better. [![arXiv](https://img.shields.io/badge/arXiv-2610.10270-b31b1b.svg)](https://arxiv.org/abs/2610.10270) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robert-gyj.github.io/video-prediction-policy-2/)
 
