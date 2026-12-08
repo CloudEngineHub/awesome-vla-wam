@@ -123,6 +123,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
 
+- **GPT-GEAR**, Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning. [![arXiv](https://img.shields.io/badge/arXiv-2610.28259-b31b1b.svg)](https://arxiv.org/abs/2610.28259) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/6UOOON9/GPT-GEAR) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://6uooon9.github.io/GPT-GEAR/)
+
 - [🌟] **Has GPT-6-Astra Achieved Embodied Intelligence?** [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
 
 - **COAP**, Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement. [![arXiv](https://img.shields.io/badge/arXiv-2610.12369-b31b1b.svg)](https://arxiv.org/abs/2610.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://etmcode-bit.github.io/)
@@ -143,6 +145,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **GPT-6 Astra**, An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond. [![arXiv](https://img.shields.io/badge/arXiv-2609.24170-b31b1b.svg)](https://arxiv.org/abs/2609.24170) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodojo-benchmark.com/report/gpt-6-astra-eval)
 
+- **GPT-Policy**, In-Context Robot Learning with VLM Agents. [![arXiv](https://img.shields.io/badge/arXiv-2609.19138-b31b1b.svg)](https://arxiv.org/abs/2609.19138) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/cheng-haha/GPT-Policy) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cheng-haha.github.io/GPT-Policy/)
+
 - **Show-Harness**, Show-Harness: Just a VLM Agent Can Play Robots. [![arXiv](https://img.shields.io/badge/arXiv-2609.10522-b31b1b.svg)](https://arxiv.org/abs/2609.10522) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/Show-Harness/)
 
 - **OpenETA**, ETA: A New Agentic Paradigm for Embodied Tasks. [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/)
@@ -150,6 +154,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - [⭐️] **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/models/gemini-robotics/)
 
 - **Harness VLA**, Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. [![arXiv](https://img.shields.io/badge/arXiv-2607.08448-b31b1b.svg)](https://arxiv.org/abs/2607.08448) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harnessvla.github.io)
+
+- **Guava**, Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness. [![arXiv](https://img.shields.io/badge/arXiv-2606.18363-b31b1b.svg)](https://arxiv.org/abs/2606.18363) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/hdacnw/guava-release) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://guava-harness.github.io/)
 
 - **CaP-X**, CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2603.22435-b31b1b.svg)](https://arxiv.org/abs/2603.22435) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://capgym.github.io)
 
