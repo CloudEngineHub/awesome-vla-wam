@@ -415,6 +415,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **GR00T 2**, GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation. [![Paper](https://img.shields.io/badge/Paper-Link-blue)](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/gr00t-2/)
 
+- **AW-0**, Agentic World Action Models. [![arXiv](https://img.shields.io/badge/arXiv-2610.30136-b31b1b.svg)](https://arxiv.org/abs/2610.30136) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/ZhuoyangLiu2005/agentic-wam) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-wam.github.io/)
+
 - [⭐️] **Dream-1**, Zero-Shot to New Robots: Introducing Dream-1. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dreamlabs.ai/research/dream-1/)
 
 - **VPP2**, Video Prediction Policy 2: Predict Better, Act Better. [![arXiv](https://img.shields.io/badge/arXiv-2610.10270-b31b1b.svg)](https://arxiv.org/abs/2610.10270) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robert-gyj.github.io/video-prediction-policy-2/)
