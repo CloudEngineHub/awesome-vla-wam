@@ -105,6 +105,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
 
+- [⭐️] **PEAR**, Training Reasoning Models in Simulation to Natively Use Real Robots. [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/mit-han-lab/pear) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/)
+
 - [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/)
 
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
