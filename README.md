@@ -107,6 +107,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **RoMA**, RoMA: VLM as Universal Robot Policy via Environment Scaling. [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/vlm-as-policy/RoMA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
 
+- **LEAP**, LEAP: Lean as Policy for Verifiable Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.36564-b31b1b.svg)](https://arxiv.org/abs/2611.36564) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lean-as-policy.github.io/)
+
 - **X-Harness**, Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/google-research/x-as-policies) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/)
 
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/)
