@@ -157,11 +157,21 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **ReKep**, ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2409.01652-b31b1b.svg)](https://arxiv.org/abs/2409.01652) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rekep-robot.github.io)
 
+- **Language Models as Zero-Shot Trajectory Generators**. [![arXiv](https://img.shields.io/badge/arXiv-2310.11604-b31b1b.svg)](https://arxiv.org/abs/2310.11604) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/kwonathan/language-models-trajectory-generators) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.robot-learning.uk/language-models-trajectory-generators)
+
 - **VoxPoser**, VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io)
+
+- **DoReMi**, DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment. [![arXiv](https://img.shields.io/badge/arXiv-2307.00329-b31b1b.svg)](https://arxiv.org/abs/2307.00329) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sites.google.com/view/doremi-paper)
 
 - **MOO**, Open-World Object Manipulation using Pre-Trained Vision-Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2303.00905-b31b1b.svg)](https://arxiv.org/abs/2303.00905) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robot-moo.github.io/)
 
+- [⭐️] **ProgPrompt**, ProgPrompt: Generating Situated Robot Task Plans using Large Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2209.11302-b31b1b.svg)](https://arxiv.org/abs/2209.11302) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/NVlabs/progprompt-vh) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://progprompt.github.io/)
+
 - [⭐️] **Code as Policies**, Code as Policies: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
+
+- [⭐️] **Inner Monologue**, Inner Monologue: Embodied Reasoning through Planning with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2207.05608-b31b1b.svg)](https://arxiv.org/abs/2207.05608) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://innermonologue.github.io/)
+
+- [⭐️] **SayCan**, Do As I Can, Not As I Say: Grounding Language in Robotic Affordances. [![arXiv](https://img.shields.io/badge/arXiv-2204.01691-b31b1b.svg)](https://arxiv.org/abs/2204.01691) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/google-research/google-research/tree/master/saycan) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://say-can.github.io/)
 
 - [⭐️] **Zero-Shot Planner**, Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents. [![arXiv](https://img.shields.io/badge/arXiv-2201.07207-b31b1b.svg)](https://arxiv.org/abs/2201.07207) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenlonghuang.com/language-planner/)
 
