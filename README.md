@@ -125,6 +125,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **CaPtain**, CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic. [![arXiv](https://img.shields.io/badge/arXiv-2610.40799v2-b31b1b.svg)](https://arxiv.org/abs/2610.40799v2) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/waltstephen/CaPtain) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://waltstephen.github.io/captain/)
 
+- **GPT-6-Astra on EBench**, Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy. [![arXiv](https://img.shields.io/badge/arXiv-2610.35832-b31b1b.svg)](https://arxiv.org/abs/2610.35832) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sage-physicalai.github.io/EBench-Astra-Tech-Report/)
+
 - **ThinkLocoManip**, ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
 
 - **FastHarness**, FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies. [![arXiv](https://img.shields.io/badge/arXiv-2610.31427-b31b1b.svg)](https://arxiv.org/abs/2610.31427) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/FastHarness/fast-harness) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fastharness.github.io/)
@@ -714,6 +716,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 
 ## Survey
+
+- RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving. [![arXiv](https://img.shields.io/badge/arXiv-2611.39431-b31b1b.svg)](https://arxiv.org/abs/2611.39431) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboagentlab.github.io/)
 
 - No Free Checker: A Survey of Verifiers for Robot Policies. [![arXiv](https://img.shields.io/badge/arXiv-2609.09250-b31b1b.svg)](https://arxiv.org/abs/2609.09250) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://github.com/ZJUSCL/Awesome-Robot-Verifier)
 
