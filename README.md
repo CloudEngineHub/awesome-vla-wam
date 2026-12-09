@@ -793,6 +793,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **LEASH**, LEASH: Stay Safe in Agentic Robotics. [![arXiv](https://img.shields.io/badge/arXiv-2611.14115-b31b1b.svg)](https://arxiv.org/abs/2611.14115) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zhuqinfeng1999.github.io/LEASH/)
 
+- **ForceBench**, ForceBench: Benchmarking Force Integration for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2610.19604-b31b1b.svg)](https://arxiv.org/abs/2610.19604) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/forcebench-platform/ForceBench) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://forcebench-platform.github.io/)
+
 - **RoboQuest**, RoboQuest: Generalist Physical Agents that Search, Inspect and Test. [![arXiv](https://img.shields.io/badge/arXiv-2610.10388-b31b1b.svg)](https://arxiv.org/abs/2610.10388) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://declare-lab.github.io/RoboQuest/)
 
 - **RoboDojo**, RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies. [![arXiv](https://img.shields.io/badge/arXiv-2607.04434-b31b1b.svg)](https://arxiv.org/abs/2607.04434) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodojo-benchmark.com)
