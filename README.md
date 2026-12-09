@@ -741,6 +741,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robotics Datasets
 
+- **FLORA**, FLORA: An Open Model Suite for Scaling Robotics Data Engines. [![arXiv](https://img.shields.io/badge/arXiv-2610.31779-b31b1b.svg)](https://arxiv.org/abs/2610.31779) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/NVlabs/Flora) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/flora/)
+
 - **RoboQuest**, RoboQuest: Generalist Physical Agents that Search, Inspect and Test. [![arXiv](https://img.shields.io/badge/arXiv-2610.10388-b31b1b.svg)](https://arxiv.org/abs/2610.10388) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/datasets/declare-lab/RoboQuest)
 
 - [⭐️] **ABC-130k**, Scalable Behavior Cloning with Open Data, Training, and Evaluation. [![arXiv](https://img.shields.io/badge/arXiv-2606.27375-b31b1b.svg)](https://arxiv.org/abs/2606.27375) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://abc.bot)
