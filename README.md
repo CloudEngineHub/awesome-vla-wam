@@ -196,6 +196,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## VLA Models
 
+- **Robota-Embed**, Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution. [![arXiv](https://img.shields.io/badge/arXiv-2610.19495-b31b1b.svg)](https://arxiv.org/abs/2610.19495) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-embed/)
+
 - [🌟] **MINERVA**, MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO? [![arXiv](https://img.shields.io/badge/arXiv-2609.03715-b31b1b.svg)](https://arxiv.org/abs/2609.03715)
 
 - **ZETA**, ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2609.02546-b31b1b.svg)](https://arxiv.org/abs/2609.02546)
