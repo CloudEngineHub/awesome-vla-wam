@@ -101,6 +101,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robot-Use Agents
 
+- **Cléo**, Cléo: From Robot-Use To Robot-Dev Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.07934-b31b1b.svg)](https://arxiv.org/abs/2612.07934) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cleo.blog/)
+
 - **FlashRobo**, FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/xiyuanyang45/FlashRobo) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/)
 
 - **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/roboterax/Fast-RUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/)
@@ -116,6 +118,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - **ACAP**, ACAP: Asynchronous Coding Agents for Efficient Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.31205-b31b1b.svg)](https://arxiv.org/abs/2611.31205) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://projects.zxhezexin.com/acap/)
 
 - [🌟] **Embo-Harness**, Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/)
+
+- **ForceHarness**, ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models. [![arXiv](https://img.shields.io/badge/arXiv-2611.21099-b31b1b.svg)](https://arxiv.org/abs/2611.21099) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/showlab/ForceHarness) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/ForceHarness/)
 
 - [⭐️] **PEAR**, Training Reasoning Models in Simulation to Natively Use Real Robots. [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/mit-han-lab/pear) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/)
 
