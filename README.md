@@ -107,6 +107,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/roboterax/Fast-RUA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/)
 
+- **StageCraft**, Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.04330-b31b1b.svg)](https://arxiv.org/abs/2612.04330) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/yy-yi/StageCraft) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yy-yi.github.io/StageCraft/)
+
 - **RoMA**, RoMA: VLM as Universal Robot Policy via Environment Scaling. [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![GitHub](https://img.shields.io/badge/GitHub-Code-black)](https://github.com/vlm-as-policy/RoMA) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
 
 - **LEAP**, LEAP: Lean as Policy for Verifiable Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.36564-b31b1b.svg)](https://arxiv.org/abs/2611.36564) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lean-as-policy.github.io/)
