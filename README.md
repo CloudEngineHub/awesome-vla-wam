@@ -115,7 +115,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **LEAP**, LEAP: Lean as Policy for Verifiable Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.36564-b31b1b.svg)](https://arxiv.org/abs/2611.36564) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lean-as-policy.github.io/)
 
-- **X-Harness**, Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/google-research/x-as-policies)
+- [⭐️] **X-Harness**, Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/google-research/x-as-policies)
 
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/cxcscmu/AgentRoboCritic)
 
@@ -167,7 +167,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **OpenETA**, ETA: A New Agentic Paradigm for Embodied Tasks. [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/v1.html) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/OpenMOSS/OpenETA)
 
-- [⭐️] **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
+- **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
 
 - **Harness VLA**, Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. [![arXiv](https://img.shields.io/badge/arXiv-2607.08448-b31b1b.svg)](https://arxiv.org/abs/2607.08448) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harnessvla.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RLinf/RPent)
 
@@ -177,11 +177,11 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Dream2Flow**, Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow. [![arXiv](https://img.shields.io/badge/arXiv-2512.24766-b31b1b.svg)](https://arxiv.org/abs/2512.24766) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dream2flow.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/KDharmarajanDev/Dream2Flow)
 
-- **ReKep**, ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2409.01652-b31b1b.svg)](https://arxiv.org/abs/2409.01652) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rekep-robot.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huangwl18/ReKep)
+- [⭐️] **ReKep**, ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2409.01652-b31b1b.svg)](https://arxiv.org/abs/2409.01652) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rekep-robot.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huangwl18/ReKep)
 
 - **Language Models as Zero-Shot Trajectory Generators**. [![arXiv](https://img.shields.io/badge/arXiv-2310.11604-b31b1b.svg)](https://arxiv.org/abs/2310.11604) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.robot-learning.uk/language-models-trajectory-generators) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/kwonathan/language-models-trajectory-generators)
 
-- **VoxPoser**, VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huangwl18/VoxPoser)
+- [⭐️] **VoxPoser**, VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huangwl18/VoxPoser)
 
 - **DoReMi**, DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment. [![arXiv](https://img.shields.io/badge/arXiv-2307.00329-b31b1b.svg)](https://arxiv.org/abs/2307.00329) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sites.google.com/view/doremi-paper)
 
@@ -206,7 +206,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **ZETA**, ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2609.02546-b31b1b.svg)](https://arxiv.org/abs/2609.02546)
 
-- [⭐️] **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
+- **Gemini Robotics 2**, Gemini Robotics 2: The intelligence layer to power any kind of robot. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
 
 - **TurboVLA**, TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM. [![arXiv](https://img.shields.io/badge/arXiv-2607.27205-b31b1b.svg)](https://arxiv.org/abs/2607.27205) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://h-embodvis.github.io/TurboVLA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/H-EmbodVis/TurboVLA)
 
@@ -214,7 +214,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **VLA Grounder**, VLA Grounder: Language-Conditioning Space Optimization for Black-Box VLA Models. [![arXiv](https://img.shields.io/badge/arXiv-2607.04517-b31b1b.svg)](https://arxiv.org/abs/2607.04517) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cognitiveaisystems.github.io/VLA-Grounder/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/CognitiveAISystems/VLA-Grounder)
 
-- [⭐️] **Qwen-RobotManip**, Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models. [![arXiv](https://img.shields.io/badge/arXiv-2606.17846-b31b1b.svg)](https://arxiv.org/abs/2606.17846) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://qwen.ai/blog?id=qwen-robotmanip)
+- **Qwen-RobotManip**, Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models. [![arXiv](https://img.shields.io/badge/arXiv-2606.17846-b31b1b.svg)](https://arxiv.org/abs/2606.17846) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://qwen.ai/blog?id=qwen-robotmanip)
 
 - **FOCA-VLA** FOCA: Future-Oriented Conditioning for Data-Efficient Vision-Language-Action Adaptation. [![arXiv](https://img.shields.io/badge/arXiv-2606.20867-b31b1b.svg)](https://arxiv.org/abs/2606.20867) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://focavla.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/cair-vinuni/FOCA)
 
@@ -296,7 +296,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **VLA-Adapter**, VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model. [![arXiv](https://img.shields.io/badge/arXiv-2509.09372-b31b1b.svg)](https://arxiv.org/abs/2509.09372) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vla-adapter.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/OpenHelix-Team/VLA-Adapter)
 
-- **SimpleVLA-RL**, SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning. [![arXiv](https://img.shields.io/badge/arXiv-2509.09674-b31b1b.svg)](https://arxiv.org/abs/2509.09674) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/PRIME-RL/SimpleVLA-RL)
+- [⭐️] **SimpleVLA-RL**, SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning. [![arXiv](https://img.shields.io/badge/arXiv-2509.09674-b31b1b.svg)](https://arxiv.org/abs/2509.09674) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/PRIME-RL/SimpleVLA-RL)
 
 - **ATE**, Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance. [![arXiv](https://img.shields.io/badge/arXiv-2509.02055-b31b1b.svg)](https://arxiv.org/abs/2509.02055) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://align-then-steer.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/TeleHuman/Align-Then-Steer)
 
@@ -316,7 +316,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **TGRPO**, TGRPO: Fine-tuning Vision-Language-Action Model via Trajectory-wise Group Relative Policy Optimization. [![arXiv](https://img.shields.io/badge/arXiv-2506.08440-b31b1b.svg)](https://arxiv.org/abs/2506.08440)
 
-- **SmolVLA**, SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics. [![arXiv](https://img.shields.io/badge/arXiv-2506.01844-b31b1b.svg)](https://arxiv.org/abs/2506.01844) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/blog/smolvla) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huggingface/lerobot)
+- [⭐️] **SmolVLA**, SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics. [![arXiv](https://img.shields.io/badge/arXiv-2506.01844-b31b1b.svg)](https://arxiv.org/abs/2506.01844) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/blog/smolvla) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/huggingface/lerobot)
 
 - **4D-VLA**, 4D-VLA: Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration. [![arXiv](https://img.shields.io/badge/arXiv-2506.22242-b31b1b.svg)](https://arxiv.org/abs/2506.22242) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/LogosIntelligenceLab/4D-VLA)
 
@@ -435,7 +435,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **AW-0**, Agentic World Action Models. [![arXiv](https://img.shields.io/badge/arXiv-2610.30136-b31b1b.svg)](https://arxiv.org/abs/2610.30136) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-wam.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/ZhuoyangLiu2005/agentic-wam)
 
-- [⭐️] **Dream-1**, Zero-Shot to New Robots: Introducing Dream-1. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dreamlabs.ai/research/dream-1/)
+- **Dream-1**, Zero-Shot to New Robots: Introducing Dream-1. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dreamlabs.ai/research/dream-1/)
 
 - **VPP2**, Video Prediction Policy 2: Predict Better, Act Better. [![arXiv](https://img.shields.io/badge/arXiv-2610.10270-b31b1b.svg)](https://arxiv.org/abs/2610.10270) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robert-gyj.github.io/video-prediction-policy-2/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/roboterax/video-prediction-policy-2)
 
@@ -511,7 +511,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Cosmos Policy**, Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning. [![arXiv](https://img.shields.io/badge/arXiv-2601.16163-b31b1b.svg)](https://arxiv.org/abs/2601.16163) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/NVlabs/cosmos-policy)
 
-- [⭐️] **World-VLA-Loop**, World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy. [![arXiv](https://img.shields.io/badge/arXiv-2602.06508-b31b1b.svg)](https://arxiv.org/abs/2602.06508) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/World-VLA-Loop/)
+- **World-VLA-Loop**, World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy. [![arXiv](https://img.shields.io/badge/arXiv-2602.06508-b31b1b.svg)](https://arxiv.org/abs/2602.06508) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/World-VLA-Loop/)
 
 - [⭐️] **Lingbot-VA**, Causal World Modeling for Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2601.21998-b31b1b.svg)](https://arxiv.org/abs/2601.21998) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://technology.robbyant.com/lingbot-va) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/robbyant/lingbot-va)
 
@@ -543,7 +543,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **FLARE**, FLARE: Robot Learning with Implicit World Modeling. [![arXiv](https://img.shields.io/badge/arXiv-2505.15659-b31b1b.svg)](https://arxiv.org/abs/2505.15659) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/flare)
 
-- **UWM**, Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets. [![arXiv](https://img.shields.io/badge/arXiv-2504.02792-b31b1b.svg)](https://arxiv.org/abs/2504.02792) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://weirdlabuw.github.io/uwm/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/WEIRDLabUW/unified-world-model)
+- [⭐️] **UWM**, Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets. [![arXiv](https://img.shields.io/badge/arXiv-2504.02792-b31b1b.svg)](https://arxiv.org/abs/2504.02792) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://weirdlabuw.github.io/uwm/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/WEIRDLabUW/unified-world-model)
 
 - **MineWorld**, MineWorld: a Real-Time and Open-Source Interactive World Model on Minecraft. [![arXiv](https://img.shields.io/badge/arXiv-2504.08388-b31b1b.svg)](https://arxiv.org/abs/2504.08388) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/microsoft/mineworld)
 
@@ -581,11 +581,11 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Dynalang**, Learning to Model the World with Language. [![arXiv](https://img.shields.io/badge/arXiv-2308.01399-b31b1b.svg)](https://arxiv.org/abs/2308.01399) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dynalang.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/jlin816/dynalang)
 
-- **UniPi**, Learning Universal Policies via Text-Guided Video Generation. [![arXiv](https://img.shields.io/badge/arXiv-2302.00111-b31b1b.svg)](https://arxiv.org/abs/2302.00111) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://universal-policy.github.io/unipi/)
+- [⭐️] **UniPi**, Learning Universal Policies via Text-Guided Video Generation. [![arXiv](https://img.shields.io/badge/arXiv-2302.00111-b31b1b.svg)](https://arxiv.org/abs/2302.00111) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://universal-policy.github.io/unipi/)
 
 - [⭐️] **DreamerV3**, Mastering Diverse Domains through World Models. [![arXiv](https://img.shields.io/badge/arXiv-2301.04104-b31b1b.svg)](https://arxiv.org/abs/2301.04104) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://danijar.com/project/dreamerv3/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/danijar/dreamerv3)
 
-- **DayDreamer**, DayDreamer: World Models for Physical Robot Learning. [![arXiv](https://img.shields.io/badge/arXiv-2206.14176-b31b1b.svg)](https://arxiv.org/abs/2206.14176) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://danijar.com/project/daydreamer/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/danijar/daydreamer)
+- [⭐️] **DayDreamer**, DayDreamer: World Models for Physical Robot Learning. [![arXiv](https://img.shields.io/badge/arXiv-2206.14176-b31b1b.svg)](https://arxiv.org/abs/2206.14176) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://danijar.com/project/daydreamer/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/danijar/daydreamer)
 
 - **MWM**, Masked World Models for Visual Control. [![arXiv](https://img.shields.io/badge/arXiv-2206.14244-b31b1b.svg)](https://arxiv.org/abs/2206.14244) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sites.google.com/view/mwm-rl) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/younggyoseo/MWM)
 
@@ -628,7 +628,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **RDT-1B**, RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2410.07864-b31b1b.svg)](https://arxiv.org/abs/2410.07864) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rdt-robotics.github.io/rdt-robotics/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/thu-ml/RoboticsDiffusionTransformer)
 
-- **HPT**, Scaling Proprioceptive-Visual Learning with Heterogeneous Pre-trained Transformers. [![arXiv](https://img.shields.io/badge/arXiv-2409.20537-b31b1b.svg)](https://arxiv.org/abs/2409.20537) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/liruiw/hpt)
+- [⭐️] **HPT**, Scaling Proprioceptive-Visual Learning with Heterogeneous Pre-trained Transformers. [![arXiv](https://img.shields.io/badge/arXiv-2409.20537-b31b1b.svg)](https://arxiv.org/abs/2409.20537) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/liruiw/hpt)
 
 - **MDT**, Multimodal Diffusion Transformer: Learning Versatile Behavior from Multimodal Goals. [![arXiv](https://img.shields.io/badge/arXiv-2407.05996-b31b1b.svg)](https://arxiv.org/abs/2407.05996) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://intuitive-robots.github.io/mdt_policy/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/intuitive-robots/mdt_policy)
 
@@ -654,7 +654,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **SafeDAgger**, Query-Efficient Imitation Learning for End-to-End Autonomous Driving. [![arXiv](https://img.shields.io/badge/arXiv-1605.06450-b31b1b.svg)](https://arxiv.org/abs/1605.06450)
 
-- **DAgger**, A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. [![arXiv](https://img.shields.io/badge/arXiv-1011.0686-b31b1b.svg)](https://arxiv.org/abs/1011.0686)
+- [⭐️] **DAgger**, A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. [![arXiv](https://img.shields.io/badge/arXiv-1011.0686-b31b1b.svg)](https://arxiv.org/abs/1011.0686)
 
 ## Locomotion
 
@@ -704,7 +704,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Genie**, Genie: Generative Interactive Environments. [![arXiv](https://img.shields.io/badge/arXiv-2402.15391-b31b1b.svg)](https://arxiv.org/abs/2402.15391) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sites.google.com/view/genie-2024/)
 
-- **LAPO**, Learning to Act without Actions. [![arXiv](https://img.shields.io/badge/arXiv-2312.10812-b31b1b.svg)](https://arxiv.org/abs/2312.10812) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/schmidtdominik/LAPO)
+- [⭐️] **LAPO**, Learning to Act without Actions. [![arXiv](https://img.shields.io/badge/arXiv-2312.10812-b31b1b.svg)](https://arxiv.org/abs/2312.10812) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/schmidtdominik/LAPO)
 
 - **AVDC**, Learning to Act from Actionless Videos through Dense Correspondences. [![arXiv](https://img.shields.io/badge/arXiv-2310.08576-b31b1b.svg)](https://arxiv.org/abs/2310.08576) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://flow-diffusion.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/flow-diffusion/AVDC)
 
@@ -716,7 +716,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **Xiaomi-Robotics-1**, Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories. [![arXiv](https://img.shields.io/badge/arXiv-2607.15330-b31b1b.svg)](https://arxiv.org/abs/2607.15330) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robotics.xiaomi.com/xiaomi-robotics-1.html) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1)
 
-- [⭐️] **HumanScale**, HumanScale: Egocentric Human Video Can Outperform Real-Robot Data for Embodied Pretraining. [![arXiv](https://img.shields.io/badge/arXiv-2606.20521-b31b1b.svg)](https://arxiv.org/abs/2606.20521)
+- **HumanScale**, HumanScale: Egocentric Human Video Can Outperform Real-Robot Data for Embodied Pretraining. [![arXiv](https://img.shields.io/badge/arXiv-2606.20521-b31b1b.svg)](https://arxiv.org/abs/2606.20521)
 
 - **HumanEgo**, HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos. [![arXiv](https://img.shields.io/badge/arXiv-2605.24934-b31b1b.svg)](https://arxiv.org/abs/2605.24934) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://humanego-ai.github.io) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/TX-Leo/HumanEgo)
 
@@ -825,7 +825,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **PAI-Bench**, PAI-Bench: A Comprehensive Benchmark For Physical AI. [![arXiv](https://img.shields.io/badge/arXiv-2512.01989-b31b1b.svg)](https://arxiv.org/abs/2512.01989) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/spaces/shi-labs/physical-ai-bench-leaderboard) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/SHI-Labs/physical-ai-bench)
 
-- **LIBERO-Plus**, LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models. [![arXiv](https://img.shields.io/badge/arXiv-2510.13626-b31b1b.svg)](https://arxiv.org/abs/2510.13626) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sylvestf.github.io/LIBERO-plus/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/sylvestf/LIBERO-plus)
+- [⭐️] **LIBERO-Plus**, LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models. [![arXiv](https://img.shields.io/badge/arXiv-2510.13626-b31b1b.svg)](https://arxiv.org/abs/2510.13626) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sylvestf.github.io/LIBERO-plus/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/sylvestf/LIBERO-plus)
 
 - **RoboChallenge**, RoboChallenge: Large-scale Real-robot Evaluation of Embodied Policies. [![arXiv](https://img.shields.io/badge/arXiv-2510.17950-b31b1b.svg)](https://arxiv.org/abs/2510.17950) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robochallenge.ai/home) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RoboChallenge/RoboChallengeInference)
 
