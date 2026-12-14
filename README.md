@@ -123,6 +123,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **X-Harness**, Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/google-research/x-as-policies)
 
+- **PyRUA-Dex**, PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents. [![arXiv](https://img.shields.io/badge/arXiv-2611.33144-b31b1b.svg)](https://arxiv.org/abs/2611.33144) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vme0522.github.io/PyRUA-Dex/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
+
 - **AgentRoboCritic**, AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/cxcscmu/AgentRoboCritic)
 
 - **ACAP**, ACAP: Asynchronous Coding Agents for Efficient Robot Control. [![arXiv](https://img.shields.io/badge/arXiv-2611.31205-b31b1b.svg)](https://arxiv.org/abs/2611.31205) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://projects.zxhezexin.com/acap/)
