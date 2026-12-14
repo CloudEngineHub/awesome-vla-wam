@@ -133,6 +133,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - [⭐️] **PEAR**, Training Reasoning Models in Simulation to Natively Use Real Robots. [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/mit-han-lab/pear)
 
+- **ACE-CaP-0**, ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience. [![arXiv](https://img.shields.io/badge/arXiv-2611.16872-b31b1b.svg)](https://arxiv.org/abs/2611.16872) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://acerobotics2025.github.io/ACE-CaP/)
+
 - [🌟] **Embodied First Exam** [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/mll-lab-nu/embodied-first-exam)
 
 - **AMP1**, On Agentic Manipulation Policies. [![arXiv](https://img.shields.io/badge/arXiv-2611.09892-b31b1b.svg)](https://arxiv.org/abs/2611.09892) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-amp/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/apple-aiml-research/ml-amp)
