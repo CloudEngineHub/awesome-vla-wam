@@ -385,6 +385,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## World Models
 
+- **ContactFlow**, ContactFlow: A video action conditioning that transfers across embodiments. [![arXiv](https://img.shields.io/badge/arXiv-2607.26579-b31b1b.svg)](https://arxiv.org/abs/2607.26579) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://contactflow.lol)
+
 - [⭐️] **MUNDO**, MUNDO: Towards Customizable World Models. [![arXiv](https://img.shields.io/badge/arXiv-2611.37932-b31b1b.svg)](https://arxiv.org/abs/2611.37932) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/Luo-Yihang/Mundo)
 
 - **Real2Worlds2Real**, Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.31098-b31b1b.svg)](https://arxiv.org/abs/2611.31098) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://real2worlds2real.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/real2worlds2real/real2worlds2real)
