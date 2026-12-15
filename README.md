@@ -437,6 +437,10 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **TouchWAM**, TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models. [![arXiv](https://img.shields.io/badge/arXiv-2612.09653-b31b1b.svg)](https://arxiv.org/abs/2612.09653) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://touchwam.phanes-ai.com/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/PhanesAI/TouchWAM)
 
+- **JEV-WAM**, JEV-WAM: In-Context Learning from Human Ego Demonstrations. [![arXiv](https://img.shields.io/badge/arXiv-2612.09104-b31b1b.svg)](https://arxiv.org/abs/2612.09104) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://primorlee.github.io/JEV-WAM/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/primorLee/JEV-WAM)
+
+- **I-WAM**, I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://primorlee.github.io/I-WAM/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/primorLee/I-WAM)
+
 - **FoveaWAM**, FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.31705-b31b1b.svg)](https://arxiv.org/abs/2611.31705) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://foveawam.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/ArrebolBlack/FoveaWAM)
 
 - **MAWAM**, MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.25105-b31b1b.svg)](https://arxiv.org/abs/2611.25105) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/lpr/mawam/)
