@@ -214,6 +214,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## VLA Models
 
+- [⭐️] **π1**, π1: Expanding the Horizon of Physical Autonomy. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://www.pi.website/download/pi1.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.pi.website/blog/pi1)
+
 - **Robota-Embed**, Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution. [![arXiv](https://img.shields.io/badge/arXiv-2610.19495-b31b1b.svg)](https://arxiv.org/abs/2610.19495) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-embed/)
 
 - [🌟] **MINERVA**, MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO? [![arXiv](https://img.shields.io/badge/arXiv-2609.03715-b31b1b.svg)](https://arxiv.org/abs/2609.03715) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/k1000dai/MINERVA)
