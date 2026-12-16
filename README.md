@@ -103,6 +103,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robot-Use Agents
 
+- **Robodive**, Robodive: Real-Time Zero-Oracle Robot-Use Agent Harness. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodives.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/OpenDCAI/Robodive)
+
 - **SPAR**, Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment. [![arXiv](https://img.shields.io/badge/arXiv-2612.22941-b31b1b.svg)](https://arxiv.org/abs/2612.22941) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manyuan97.github.io/spar/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/manyuan97/spar)
 
 - **Lento 1.0**, Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces. [![arXiv](https://img.shields.io/badge/arXiv-2612.18627-b31b1b.svg)](https://arxiv.org/abs/2612.18627) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lento-1.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RLinf/RPent)
