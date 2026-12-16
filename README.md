@@ -678,6 +678,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Locomotion
 
+- **Super Visual Mimic**, Super Visual Mimic: Learning Perceptive Humanoid Control in Hours. [![arXiv](https://img.shields.io/badge/arXiv-2612.23596-b31b1b.svg)](https://arxiv.org/abs/2612.23596) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://supervisualmimic.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/SuperVisualMimic/SuperVisualMimic)
+
 - [⭐️] **SuperMimic**, SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model. [![arXiv](https://img.shields.io/badge/arXiv-2610.28480-b31b1b.svg)](https://arxiv.org/abs/2610.28480) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://supermimic.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/HybridRobotics/supermimic)
 
 - **UniAct**, UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots. [![arXiv](https://img.shields.io/badge/arXiv-2512.24321-b31b1b.svg)](https://arxiv.org/abs/2512.24321) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jnnan.github.io/uniact/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/jnnan/uniact-code)
