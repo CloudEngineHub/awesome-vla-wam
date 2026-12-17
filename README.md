@@ -266,6 +266,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **SG-VLA**, SG-VLA: Learning Spatially-Grounded Vision-Language-Action Models for Mobile Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2603.22760-b31b1b.svg)](https://arxiv.org/abs/2603.22760) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://trs07170.github.io/SG-VLA/)
 
+- **DyQ-VLA**, DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness. [![arXiv](https://img.shields.io/badge/arXiv-2603.07904-b31b1b.svg)](https://arxiv.org/abs/2603.07904) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zhengzihaopku.github.io/DyQ-VLA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/zhengzihaoPKU/DyQ-VLA)
+
 - **Pri4R**, Pri4R: Learning World Dynamics for Vision-Language-Action Models with Privileged 4D Representation. [![arXiv](https://img.shields.io/badge/arXiv-2603.01549-b31b1b.svg)](https://arxiv.org/abs/2603.01549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jiiiisoo.github.io/Pri4R/)
 
 - [⭐️] **VLANeXt**, VLANeXt: Recipes for Building Strong VLA Models. [![arXiv](https://img.shields.io/badge/arXiv-2602.18532v2-b31b1b.svg)](https://arxiv.org/abs/2602.18532v2) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/VLANeXt/#icml-title) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/DravenALG/VLANeXt)
