@@ -115,6 +115,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Robota-RSI**, Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.13193-b31b1b.svg)](https://arxiv.org/abs/2612.13193) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-rsi/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/robota-ai/robota)
 
+- **EVA**, EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.09399-b31b1b.svg)](https://arxiv.org/abs/2612.09399)
+
 - **Cléo**, Cléo: From Robot-Use To Robot-Dev Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.07934-b31b1b.svg)](https://arxiv.org/abs/2612.07934) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cleo.blog/)
 
 - **FlashRobo**, FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/xiyuanyang45/FlashRobo)
