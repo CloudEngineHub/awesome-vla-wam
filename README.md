@@ -111,6 +111,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Bayesian-RUA**, Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.22791-b31b1b.svg)](https://arxiv.org/abs/2612.22791) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/DataArcTech/Bayesian-RUA)
 
+- **TurboRUA**, Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.21840-b31b1b.svg)](https://arxiv.org/abs/2612.21840) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://littleor.github.io/TurboRUA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/Littleor/TurboRUA)
+
 - **Lento 1.0**, Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces. [![arXiv](https://img.shields.io/badge/arXiv-2612.18627-b31b1b.svg)](https://arxiv.org/abs/2612.18627) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lento-1.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RLinf/RPent)
 
 - **PyRUA-Coder 1.0**, PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.17172-b31b1b.svg)](https://arxiv.org/abs/2612.17172) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/coder/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
