@@ -103,6 +103,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robot-Use Agents
 
+- **PEAR-Go**, PEAR-Go: Learning to Use Robots Efficiently. [![arXiv](https://img.shields.io/badge/arXiv-2612.29072-b31b1b.svg)](https://arxiv.org/abs/2612.29072) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://czg1225.github.io/PEAR-Go-Project-Page/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/czg1225/PEAR-Go)
+
 - **Robodive**, Robodive: Real-Time Zero-Oracle Robot-Use Agent Harness. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robodives.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/OpenDCAI/Robodive)
 
 - **SPAR**, Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment. [![arXiv](https://img.shields.io/badge/arXiv-2612.22941-b31b1b.svg)](https://arxiv.org/abs/2612.22941) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manyuan97.github.io/spar/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/manyuan97/spar)
