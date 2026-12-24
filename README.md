@@ -103,6 +103,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robot-Use Agents
 
+- **StreamingRUA**, StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.37232-b31b1b.svg)](https://arxiv.org/abs/2612.37232) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/mikamikasuki/StreamingRUA)
+
 - **Datum**, Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.35146-b31b1b.svg)](https://arxiv.org/abs/2612.35146) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bennidict23.github.io/Datum-4B/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/bennidict23/Datum-4B)
 
 - **PEAR-Go**, PEAR-Go: Learning to Use Robots Efficiently. [![arXiv](https://img.shields.io/badge/arXiv-2612.29072-b31b1b.svg)](https://arxiv.org/abs/2612.29072) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://czg1225.github.io/PEAR-Go-Project-Page/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/czg1225/PEAR-Go)
