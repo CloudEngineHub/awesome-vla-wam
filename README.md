@@ -109,6 +109,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **Datum**, Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.35146-b31b1b.svg)](https://arxiv.org/abs/2612.35146) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bennidict23.github.io/Datum-4B/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/bennidict23/Datum-4B)
 
+- **AuroRUA**, AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning. [![arXiv](https://img.shields.io/badge/arXiv-2612.31345-b31b1b.svg)](https://arxiv.org/abs/2612.31345) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://auro-rua.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/ruili3/auro-rua)
+
 - **PEAR-Go**, PEAR-Go: Learning to Use Robots Efficiently. [![arXiv](https://img.shields.io/badge/arXiv-2612.29072-b31b1b.svg)](https://arxiv.org/abs/2612.29072) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://czg1225.github.io/PEAR-Go-Project-Page/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/czg1225/PEAR-Go)
 
 - **Ora**, Ora: Real-Time, Long-Context Robot Intelligence. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ora-omni.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/amazon-far/Ora)
@@ -133,7 +135,7 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 - **FlashRobo**, FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/xiyuanyang45/FlashRobo)
 
-- **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/roboterax/Fast-RUA)
+- [⭐️] **Fast-RUA**, Fast-RUA: Post-Training a Real-Time Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/roboterax/Fast-RUA)
 
 - **StageCraft**, Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.04330-b31b1b.svg)](https://arxiv.org/abs/2612.04330) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yy-yi.github.io/StageCraft/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/yy-yi/StageCraft)
 
